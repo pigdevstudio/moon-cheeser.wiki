@@ -32,8 +32,7 @@ Since the game is aimed to be a **casual** mobile game, the major audience of Mo
 The game **genre** allows the audience to be even broader, the genre is simple with no complexity from the player's side since they will only have one input. Also, this allows us to **experiment** with the audience on the fly, gathering player's **data**, like who spend more time playing, the average time spent on each session, and focus on **new features** focused on that audience.
 
 ## Team
-Since Moon Cheeser is simple enough we will need just some good developers on the team:
 
 | name            | email                     | github profile   |
 |-----------------|---------------------------|------------------|
-| Henrique Campos | henriiquecampos@gmail.com | [/henriiquecampos](https://github.com/henriiquecampos)|
+| Henrique Campos | henriquecampos@pigdev.studio | [/henriiquecampos](https://github.com/henriiquecampos)|
