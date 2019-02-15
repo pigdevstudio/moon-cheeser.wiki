@@ -37,4 +37,3 @@ Since Moon Cheeser is simple enough we will need just some good developers on th
 | name            | email                     | github profile   |
 |-----------------|---------------------------|------------------|
 | Henrique Campos | henriiquecampos@gmail.com | [/henriiquecampos](https://github.com/henriiquecampos)|
-| Jonathan Moraes | arkyebr@gmail.com         | [/arkye](https://github.com/arkye)|
