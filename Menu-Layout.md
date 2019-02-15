@@ -14,36 +14,6 @@ The **title screen** is where the game will begin after the splash screen. It is
 
 ![Tittle Screen Mockup](http://i.imgur.com/StDWvaN.png)
 
-## Legal Info
-The legal info can be displayed along with the credits, inside the **Credits Screen**, since the game will be available on **Creative Commons and MIT**, we can give the attributions along with the credits.
-Credits Screen.
-
-The credits screen will show all the involved people in the project plus all the open source tools used.
-
-**Project Manager** – Henrique Campos
-
-**Design Director** – Henrique Campos
-
-**Art Director** – Henrique Campos
-
-**Engineering Director** – Luan Lemes
-
-Made with:
-
-**Audacity**
-
-**Atom**
-
-**Godot Engine**
-
-**Github**
-
-**Inkscape**
-
-**Krita**
-
-**LMMS**
-
 After the credits screen, the player will go back to the **title screen**.
 
 ## Game Over Screen
