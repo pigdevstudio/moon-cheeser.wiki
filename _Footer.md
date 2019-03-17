@@ -1,0 +1,2 @@
+Moon Cheeser is a game by Pigdev [available now on itch.io!](https://pigdev.itch.io/mooncheeser) :mouse: :moon: 
+You can help the project by becoming a supporter on [Patreon](https://www.patreon.com/join/pigdev?) :pig: :dollar: 
